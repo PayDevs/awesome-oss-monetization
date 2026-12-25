@@ -27,6 +27,7 @@ Variants & Options:
   * [Ko-fi](https://ko-fi.com/)
   * [tipee](https://en.tipeee.com/)
   * [Buy Me A Coffee](https://www.buymeacoffee.com/)
+  * [buymeatokens](https://buymeatokens.com/) (for AI tool costs, 0% commission, open source)
 * Self-building
   * [Stripe](https://www.stripe.com/) (self-build)
   * [PayPal](https://www.paypal.com/) (self-build)
