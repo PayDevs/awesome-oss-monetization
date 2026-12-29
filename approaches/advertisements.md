@@ -13,6 +13,7 @@ Variants & Options:
 * Ad-free option: Integrating a paid account to opt-out of ads (e.g., via a private donation platform or memberspace)
 
 ## Platforms
+* [AdCat](https://tryadcat.com/) (native ads for websites and iPhone apps, no traffic minimum)
 * [CarbonAds](https://www.carbonads.net/)
 * [EthicalAds](https://www.ethicalads.io/)
 * [Google AdSense](https://www.google.com/adsense) etc. (On webpage ads)
